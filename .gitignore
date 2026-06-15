@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 构建环境
+.build_venv/
+*.spec
+
+# 临时文件
+*.wav
+*.tmp
+nul
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 录屏产物
+*.mp4
+!test_region*.mp4
+video/
+
+# WorkBuddy
+.workbuddy/
